@@ -1,0 +1,10 @@
+{
+  "name": "AutoClipping OS",
+  "short_name": "AutoClipping",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0c0f16",
+  "theme_color": "#10131b",
+  "description": "A free browser-based video clipping workspace.",
+  "icons": []
+}
